@@ -1,0 +1,227 @@
+/* About Page Specific Styles - Beautiful Design Update */
+
+/* Corrected CSS for the hero section */
+.about-hero {
+    /* Existing background color from the image */
+    background-color: #3f3f3f;
+    /* Use a min-height for better responsiveness */
+    min-height: 50px;
+    /* Center the content vertically and horizontally */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Add padding for more space */
+    padding: 100px 20px;
+    /* Smooth transition for any changes */
+    transition: all 0.3s ease-in-out;
+    /* Styling for the bottom rounded corner */
+    border-bottom-left-radius: 1px;
+    border-bottom-right-radius: 1px;
+}
+
+.about-hero .hero-content {
+    text-align: center;
+    color: white;
+}
+
+.about-hero .hero-content h1 {
+    font-size: 4rem; /* Larger font for the main heading */
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow */
+}
+
+.about-hero .hero-content p {
+    font-size: 1.5rem; /* Larger font for the subheading */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* About Content Section */
+.about-content-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 5rem; /* Increased gap */
+    align-items: flex-start;
+}
+
+.about-us-text {
+    background-color: white; /* Explicit white background for text block */
+    padding: 3.5rem; /* More generous padding */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Soft, noticeable shadow */
+    border: 1px solid #f0f0f0; /* Subtle border */
+}
+
+.about-content-section h2 {
+    font-size: 2.5rem; /* Larger subheadings */
+    color: #222; /* Darker text for headings */
+    margin-bottom: 2rem;
+    position: relative;
+    padding-bottom: 10px; /* Space for underline */
+}
+
+.about-content-section h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 80px; /* Longer underline */
+    height: 4px; /* Thicker underline */
+    background-color: var(--primary-color); /* Primary accent color */
+    border-radius: 2px;
+}
+
+.about-content-section p {
+    line-height: 1.9; /* Improved line height for readability */
+    margin-bottom: 1.8rem; /* More spacing between paragraphs */
+    color: #444; /* Slightly darker text for main content */
+    font-size: 1.05rem;
+}
+
+.about-content-section ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem;
+}
+
+.about-content-section ul li {
+    background: #fdfdfd; /* Very light background for list items */
+    margin-bottom: 1rem;
+    padding: 15px 25px; /* More padding for list items */
+    border-left: 5px solid var(--primary-color); /* Thicker accent border */
+    border-radius: 8px; /* Slightly more rounded corners */
+    color: #333;
+    font-size: 1rem;
+    display: flex;
+    align-items: flex-start; /* Align icon and text at the top */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06); /* More prominent list item shadow */
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+.about-content-section ul li:hover {
+    transform: translateY(-3px); /* Subtle lift on hover */
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.about-content-section ul li::before {
+    content: '\f00c'; /* Font Awesome check icon */
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: var(--primary-color); /* Corrected this to use the primary color */
+    margin-right: 15px; /* More space after icon */
+    font-size: 1.2rem;
+    line-height: 1.5; /* Ensure icon aligns with text baseline */
+}
+
+.about-image {
+    padding: 20px; /* Padding around the image to separate from card edge */
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Consistent shadow with text block */
+    border: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Slightly smaller border radius for the image itself */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Inner shadow for the image */
+    transition: transform 0.3s ease-out;
+}
+
+.about-image img:hover {
+    transform: scale(1.02); /* Slight zoom on image hover */
+}
+
+
+/* Responsive adjustments for About page */
+@media (max-width: 992px) {
+    .about-content-section {
+        grid-template-columns: 1fr; /* Stack columns on smaller screens */
+        gap: 3rem; /* Adjusted gap for stacking */
+    }
+    .about-image {
+        order: -1; /* Move image to top on mobile */
+        padding: 1.5rem; /* Adjust padding for mobile image container */
+    }
+    .about-us-text {
+        padding: 2.5rem; /* Reduce padding for text block on mobile */
+    }
+    .about-hero h1 {
+        font-size: 3rem; /* Adjust hero heading size */
+    }
+    .about-hero p {
+        font-size: 1.2rem; /* Adjust hero subtitle size */
+    }
+}
+
+@media (max-width: 576px) {
+    .about-hero {
+        height: 40vh;
+        margin-bottom: 2rem;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+    .about-hero h1 {
+        font-size: 2.2rem;
+    }
+    .about-hero p {
+        font-size: 1.1rem;
+    }
+    .about-content-section {
+        padding: 0 15px; /* More padding on very small screens */
+        margin: 2rem auto;
+    }
+    .about-us-text {
+        padding: 2rem 1.5rem; /* Further reduce padding */
+    }
+    .about-content-section h2 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    .about-content-section ul li {
+        padding: 12px 18px;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* New styles for the search bar */
+.search-form {
+    display: flex;
+    align-items: center;
+    margin-left: 20px; /* Adjust spacing from nav links */
+    flex-grow: 1; /* Allows the search bar to take available space */
+    max-width: 300px; /* Limit width */
+}
+
+.search-form input[type="search"] {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 0.9em;
+    width: 100%;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.search-form button {
+    background-color: #ff6600; /* Primary button color */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+.search-form button:hover {
+    background-color: #e65c00;
+}

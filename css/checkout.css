@@ -1,0 +1,528 @@
+/* General Styling for Checkout Page */
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f0f2f5; /* Light grey background */
+  color: #333;
+}
+
+main {
+  padding: 40px 0; /* Consistent vertical padding */
+}
+
+.container {
+  max-width: 900px; /* Slightly narrower container for checkout form */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Checkout Form Container */
+.checkout-container {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 30px 40px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.checkout-container h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Summary Lines (Total Items, Total Amount) */
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.summary-line p {
+  margin-bottom: 0; /* Remove default paragraph margin */
+}
+
+.summary-line p:last-child {
+  font-weight: bold;
+  color: #ff4500; /* Orange for values */
+}
+
+/* Form Elements */
+.form-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  display: block; /* Ensure label takes full width */
+}
+
+.form-control,
+.form-select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #ff4500;
+  box-shadow: 0 0 0 3px rgba(255, 69, 0, 0.2);
+}
+
+.mb-3 {
+  margin-bottom: 20px; /* Consistent spacing between form groups */
+}
+
+/* Finalize Checkout Button */
+.btn-finalize-checkout {
+  background-color: #ff4500;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px; /* Pill shape */
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%; /* Full width button */
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px; /* Space above the button */
+}
+
+.btn-finalize-checkout:hover {
+  background-color: #e63e00;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 69, 0, 0.3);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767.98px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .checkout-container {
+    padding: 25px;
+  }
+
+  .checkout-container h2 {
+    font-size: 1.8rem;
+    padding-bottom: 10px;
+  }
+
+  .btn-finalize-checkout {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .checkout-container {
+    padding: 20px;
+  }
+}
+
+
+
+/* Shop Services Section Styling (from previous) */
+.single-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.single-service:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Newsletter section styling (from previous, with centering fix) */
+.shop-newsletter.section {
+  background: linear-gradient(135deg, #ff4500, #ff6b35);
+  color: white;
+  padding: 60px 0;
+}
+
+.shop-newsletter .inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%; /* Ensure it takes full width to center content */
+}
+
+.shop-newsletter .inner h4 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.shop-newsletter .inner p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.shop-newsletter .inner p span {
+  color: #ffeb3b;
+  font-weight: bold;
+}
+
+.newsletter-inner {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.newsletter-inner input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  background-color: white !important;
+  color: #333 !important;
+  font-size: 16px;
+  outline: none;
+  border-radius: 0;
+}
+
+.newsletter-inner input::placeholder {
+  color: #999 !important;
+}
+
+.newsletter-inner .btn {
+  border-radius: 0 !important;
+  padding: 15px 30px !important;
+  background: #ff4500 !important;
+  color: white !important;
+  font-weight: 700 !important;
+  border: none !important;
+}
+
+.newsletter-inner .btn:hover {
+  background: #e63e00 !important;
+  color: white !important;
+}
+
+/* Footer newsletter styling (from previous) */
+.newsletter-form {
+  display: flex;
+  gap: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  background-color: white !important;
+  color: #333 !important;
+  outline: none;
+}
+
+.newsletter-form input::placeholder {
+  color: #999 !important;
+}
+
+.newsletter-form .btn-primary {
+  background-color: #ff4500 !important;
+  color: white !important;
+  border: none !important;
+  padding: 12px 20px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+}
+
+.newsletter-form .btn-primary:hover {
+  background-color: #e63e00 !important;
+  color: white !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .cart-layout {
+    grid-template-columns: 1fr; /* Stack columns on smaller screens */
+  }
+
+  .cart-items-container,
+  .cart-summary-container {
+    padding: 25px 30px; /* Adjust padding for smaller screens */
+  }
+
+  .cart-item {
+    flex-direction: column; /* Stack item details and actions vertically */
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .cart-item-details {
+    width: 100%;
+  }
+
+  .cart-item-actions {
+    width: 100%;
+    justify-content: space-between; /* Distribute quantity and price/remove */
+    flex-wrap: wrap; /* Allow wrapping if needed */
+  }
+
+  .quantity-control {
+    margin-right: 0; /* Remove margin */
+  }
+
+  .item-total-price {
+    text-align: left;
+    min-width: auto;
+  }
+
+  .remove-item-btn {
+    margin-left: auto; /* Push remove button to the right */
+  }
+}
+
+@media (max-width: 767.98px) {
+  main {
+    padding: 20px 0;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+
+  .cart-items-container h2,
+  .cart-summary-container h2 {
+    font-size: 1.8rem;
+    padding-bottom: 10px;
+  }
+
+  .cart-item-details img {
+    width: 80px;
+    height: 80px;
+    margin-right: 15px;
+  }
+
+  .cart-item-info h6 {
+    font-size: 1.1rem;
+  }
+
+  .cart-item-info small {
+    font-size: 0.9rem;
+  }
+
+  .item-total-price {
+    font-size: 1.2rem;
+  }
+
+  .quantity-control input {
+    width: 50px;
+  }
+
+  .checkout-button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+  }
+
+  .shop-services.section,
+  .shop-newsletter.section {
+    padding: 40px 0;
+  }
+
+  .shop-newsletter .inner h4 {
+    font-size: 2rem;
+  }
+
+  .shop-newsletter .inner p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .cart-items-actions {
+    flex-direction: column; /* Stack quantity, price, and remove button */
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .item-total-price {
+    width: 100%;
+    text-align: left;
+  }
+
+  .remove-item-btn {
+    margin-left: 0;
+  }
+
+  .coupon-input-group {
+    flex-direction: column;
+  }
+
+  .coupon-input-group input,
+  .coupon-input-group button {
+    border-radius: 8px !important;
+    width: 100%;
+  }
+
+  .coupon-input-group input {
+    margin-bottom: 10px;
+  }
+}
+
+
+/* --- Dark Mode Styles --- */
+body.dark-mode {
+    background-color: #121212; /* Dark background */
+    color: #e0e0e0;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .nav-links a,
+body.dark-mode .footer-section a,
+body.dark-mode .footer-section p {
+    color: #e0e0e0;
+}
+
+body.dark-mode .footer-section h3 {
+    color: var(--primary-color);
+}
+
+body.dark-mode .footer-bottom {
+    background-color: #121212;
+    border-top: 1px solid #333;
+}
+
+body.dark-mode .checkout-container {
+    background-color: #1e1e1e; /* Darken the main container */
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .checkout-container h2 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+}
+
+body.dark-mode .summary-line {
+    color: #e0e0e0;
+}
+
+body.dark-mode .summary-line.total-amount {
+    border-top: 1px solid #444;
+}
+
+body.dark-mode .summary-line p:last-child {
+    color: var(--primary-color);
+}
+
+body.dark-mode .form-label {
+    color: #e0e0e0;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: #2c2c2c;
+    border-color: #444;
+    color: #fff;
+}
+
+body.dark-mode .form-control::placeholder,
+body.dark-mode .form-select::placeholder {
+    color: #a0a0a0;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.5);
+}
+
+body.dark-mode .btn-finalize-checkout {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+body.dark-mode .btn-finalize-checkout:hover {
+    background-color: var(--accent-color);
+}
+
+body.dark-mode .single-service {
+    background-color: #2c2c2c;
+    border: 1px solid #444;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .single-service:hover {
+    box-shadow: 0 12px 25px rgba(255, 255, 255, 0.12);
+}
+
+body.dark-mode .shop-newsletter.section {
+    background: linear-gradient(135deg, #ff6600, #ff8c42); /* Adjust gradient for dark mode if desired */
+    color: white;
+}
+
+body.dark-mode .shop-newsletter .inner h4,
+body.dark-mode .shop-newsletter .inner p,
+body.dark-mode .shop-newsletter .inner p span {
+    color: white;
+}
+
+body.dark-mode .newsletter-inner input {
+    background-color: #333 !important;
+    color: white !important;
+    border: 1px solid #444;
+}
+
+body.dark-mode .newsletter-inner input::placeholder {
+    color: #a0a0a0 !important;
+}
+
+body.dark-mode .newsletter-inner .btn {
+    background: var(--primary-color) !important;
+}
+
+body.dark-mode .newsletter-inner .btn:hover {
+    background: var(--accent-color) !important;
+}
+
+body.dark-mode .newsletter-form input {
+    background-color: #333 !important;
+    color: white !important;
+    border: 1px solid #444;
+}
+
+body.dark-mode .newsletter-form input::placeholder {
+    color: #a0a0a0 !important;
+}
+
+body.dark-mode .newsletter-form .btn-primary {
+    background-color: var(--primary-color) !important;
+}
+
+body.dark-mode .newsletter-form .btn-primary:hover {
+    background-color: var(--accent-color) !important;
+}

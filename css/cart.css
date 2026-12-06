@@ -1,0 +1,47 @@
+/* css/cart.css */
+
+/* Define custom orange color variables consistent with your website's header */
+:root {
+    --moto-orange: #FF5722; /* A vibrant orange, adjust this hex code if your exact orange is different */
+    --moto-orange-dark: #E64A19; /* A slightly darker shade for hover effects */
+}
+
+/* Style for the "Remove" button (Outline Orange) */
+.cart-card .btn.btn-outline-danger.cart-btn {
+    color: var(--moto-orange);
+    border-color: var(--moto-orange);
+    background-color: transparent; /* Ensures it stays transparent by default */
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.cart-card .btn.btn-outline-danger.cart-btn:hover {
+    color: #fff; /* White text for better contrast on hover */
+    background-color: var(--moto-orange-dark);
+    border-color: var(--moto-orange-dark);
+}
+
+/* Style for the "Checkout" button (Solid Orange) */
+.order-summary .btn.btn-danger.cart-btn {
+    background-color: var(--moto-orange);
+    border-color: var(--moto-orange);
+    color: #fff; /* White text for contrast */
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.order-summary .btn.btn-danger.cart-btn:hover {
+    background-color: var(--moto-orange-dark);
+    border-color: var(--moto-orange-dark);
+}
+
+/* Style for the "Continue Shopping" link */
+.order-summary .text-danger.continue-link {
+    color: var(--moto-orange) !important; /* Use !important to strongly override Bootstrap's text-danger */
+    text-decoration: none; /* Remove default underline */
+    font-weight: bold; /* Keep it bold as per previous design */
+    transition: color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.order-summary .text-danger.continue-link:hover {
+    color: var(--moto-orange-dark) !important; /* Darker orange on hover */
+    text-decoration: underline; /* Optional: add underline for hover effect */
+}
